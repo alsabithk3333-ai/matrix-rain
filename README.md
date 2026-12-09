@@ -1,8 +1,8 @@
 # matrix-rain
 
-This is a simple script written in bash, as for this program is my first ever hosting shellscript which is not that much of Impressive(don't expect too much), this program shows green letters falling down your terminal like a background theme of a hacker's (in movies not in reality ), like the Matrix. I made this because I wanted to learn how to draw on the terminal and animate with escape codes, without any extra tools. All it does is run the animation until you stop it.
+This is a simple script written in bash. It is my first ever hosted shell script, so it is not that impressive (don't expect too much). It shows green letters falling down your terminal like a hacker's background theme in the movies, not in reality, like the Matrix. I made this because I wanted to learn how to draw on the terminal and animate with escape codes, without any extra tools. All it does is run the animation until you stop it.
 
-I haven't added colour or speed also a new alphabet or emoji options yet. I'm planning to do that soon.
+I haven't added colour or speed options, or a new alphabet or emoji options, yet. I'm planning to do that soon.
 
 ## Installation
 
